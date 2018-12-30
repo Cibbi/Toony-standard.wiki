@@ -1,3 +1,3 @@
 Welcome to the Toony standard official wiki!
 
-Here there will be a quick overview of all the features this shader has to offer.
+In here you can find everything you need to know about what the different shader properties do.
