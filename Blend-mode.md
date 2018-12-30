@@ -1,0 +1,19 @@
+![](https://github.com/Cibbi/Toony-standard/blob/master/Wiki-Media/MainSection/BlendMode.png)
+The blend mode, like in standard shader, will reflect the transparency properties of the object, as listed below:
+
+#### Opaque
+
+Opaque materials will be solid objects with no transparency or holes.
+
+#### Cutout
+
+Cutout materials will be solid objects, but with holes in it depending on the alpha channel of the [main texture](https://github.com/Cibbi/Toony-standard/wiki/Main-texture).
+
+#### Fade
+
+Fade materials are transparent objects that will get more and more transparent depending on the alpha channel of the [main texture](https://github.com/Cibbi/Toony-standard/wiki/Main-texture), when the alpha is 0, the object will be completely invisible.
+
+#### Transparent
+
+Transparent materials are similar to fade materials, but, unlike fade ones, cannot become completely invisible.
+Long story short, the math behind transparent materials is more phisically accurate, so it makes it not disappear when the alpha is 0 (your windows aren't invisible after all).
