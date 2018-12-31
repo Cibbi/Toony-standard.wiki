@@ -1,4 +1,4 @@
-![](https://github.com/Cibbi/Toony-standard/blob/master/Wiki-Media/MainSection/MainTexture.png)
+![](https://github.com/Cibbi/Toony-standard/blob/master/WikiMedia/MainSection/MainTexture.png)
 
 Well, not that much to say here, is the main texture of the material _you have that right?_
 
