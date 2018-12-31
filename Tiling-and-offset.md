@@ -1,4 +1,4 @@
-![](https://github.com/Cibbi/Toony-standard/blob/master/Wiki-Media/MainSection/Tiling.png)
+![](https://github.com/Cibbi/Toony-standard/blob/master/WikiMedia/MainSection/Tiling.png)
 
 Tiling and offset parameters are used to set how many times in either the X or Y axis the texture should repeate, and how much offset should be applied to that same texture.
 
