@@ -1,4 +1,4 @@
-![](https://github.com/Cibbi/Toony-standard/blob/master/Wiki Media/MainSection/BlendMode.png)
+![]("https://github.com/Cibbi/Toony-standard/blob/master/Wiki Media/MainSection/BlendMode.png")
 The blend mode, like in standard shader, will reflect the transparency properties of the object, as listed below:
 
 #### Opaque
