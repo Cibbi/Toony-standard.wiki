@@ -2,11 +2,10 @@ This section is not under any dropdown cause contains some basic parameters that
 
 Here's the list of all the properties in this section:
 
-* Blend mode
-* Cull mode
-* Main Texture
-* Alpha cutoff
-* Normal
-* Occlusion
-* Emission
-* Tiling and offset
+* [Blend mode](https://github.com/Cibbi/Toony-standard/wiki/Blend-mode)
+* [Cull mode](https://github.com/Cibbi/Toony-standard/wiki/Cull-mode)
+* [Main texture](https://github.com/Cibbi/Toony-standard/wiki/Main-texture)
+* [Normal](https://github.com/Cibbi/Toony-standard/wiki/Normal)
+* [Occlusion](https://github.com/Cibbi/Toony-standard/wiki/Occlusion)
+* [Emission](https://github.com/Cibbi/Toony-standard/wiki/Emission)
+* [Tiling and offset](https://github.com/Cibbi/Toony-standard/wiki/Tiling-and-offset)
