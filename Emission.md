@@ -1,4 +1,4 @@
-![](https://github.com/Cibbi/Toony-standard/blob/master/Wiki-Media/MainSection/Emission.png)
+![](https://github.com/Cibbi/Toony-standard/blob/master/WikiMedia/MainSection/Emission.png)
 
 Emission makes you a Tron character!
 
