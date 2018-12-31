@@ -1,4 +1,4 @@
-![](https://github.com/Cibbi/Toony-standard/blob/master/Wiki-Media/MainSection/CullMode.png)
+![](https://github.com/Cibbi/Toony-standard/blob/master/WikiMedia/MainSection/CullMode.png)
 
 Cull mode defines which faces of a mesh will be rendered (or, if we want to be picky, it defines which faces of a mesh will be culled, and therefore not rendered).
 
