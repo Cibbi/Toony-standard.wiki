@@ -1,5 +1,5 @@
 <details>
-<summary>[Main Section](https://github.com/Cibbi/Toony-standard/wiki/Main-Section)</summary>
+<summary>Main Section</summary>
 
 * [Blend mode](https://github.com/Cibbi/Toony-standard/wiki/Blend-mode)
 * [Cull mode](https://github.com/Cibbi/Toony-standard/wiki/Cull-mode)
