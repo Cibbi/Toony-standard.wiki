@@ -1,0 +1,1 @@
+This decides the workflow of the specular calculation, with each workflow needing separate parameters in order to work.
