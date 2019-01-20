@@ -1,0 +1,1 @@
+This parameter will make you able to "move" around the shading of your model, for example making you able to have the shadowed part of yor model further back. This is to help people to avoid having to have multiple toon ramps where the only difference is where the shade changes.
