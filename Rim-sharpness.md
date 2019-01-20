@@ -1,0 +1,1 @@
+Rim sharpness determines how sharp the rim effect is, with 0 being completely smooth, and 1 being completely sharp.
