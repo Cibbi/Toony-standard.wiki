@@ -13,26 +13,26 @@
 <details>
 <summary>Toon ramp Options</summary>
 
-* Toon ramp
-* Ramp offset
-* Shadow intensity
-* Occlusion ramp offset
-* Fake light
+* [Toon ramp](https://github.com/Cibbi/Toony-standard/wiki/Toon-ramp)
+* [Ramp offset](https://github.com/Cibbi/Toony-standard/wiki/Ramp-offset)
+* [Shadow intensity](https://github.com/Cibbi/Toony-standard/wiki/Shadow-intensity)
+* [Occlusion ramp offset](https://github.com/Cibbi/Toony-standard/wiki/Occlusion-ramp-offset)
+* [Fake light](https://github.com/Cibbi/Toony-standard/wiki/Fake-light)
 </details>
 
 <details>
 <summary>Rim Light Options</summary>
 
-* Rim intensity
-* Rim strength
-* Rim sharpness
+* [Rim intensity](https://github.com/Cibbi/Toony-standard/wiki/Rim-intensity)
+* [Rim strength](https://github.com/Cibbi/Toony-standard/wiki/Rim-strength)
+* [Rim sharpness](https://github.com/Cibbi/Toony-standard/wiki/Rim-sharpness)
 </details>
 
 <details>
 <summary>Specular Options</summary>
 
-* Workflow
-  * Metallic
+* [Workflow](https://github.com/Cibbi/Toony-standard/wiki/Workflow)
+  * [Metallic](https://github.com/Cibbi/Toony-standard/wiki/Metallic)
   * Specular 
 * Smoothness
 * Specular mode
