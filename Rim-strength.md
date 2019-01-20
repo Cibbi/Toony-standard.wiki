@@ -1,0 +1,1 @@
+Rim strength will determine how much the rim effect covers the model.
