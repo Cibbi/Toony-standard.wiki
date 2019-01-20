@@ -1,0 +1,3 @@
+A metallic map is a greyscale map that defines which parts of the model are metallic and which ones aren't. it also has a slider to determine the intensity, mainly used when you have no maps set (if you have a map set you should have the slider set to 1).
+
+When making a metallic map remember that in real life an object is eihter metallic or dielectric, and there isn't anything in between, so a metallic value  that is not eihter 0 or 1 doesn't represent a realistic object, _But since is a game nobody can stop you from doing just that_.
