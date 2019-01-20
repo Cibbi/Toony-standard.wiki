@@ -1,0 +1,2 @@
+Shadow intensity is used to specify the intensity of the toon ramp.
+Like [ramp offset](https://github.com/Cibbi/Toony-standard/wiki/Ramp-offset) this is more of an utility parameter to help people avoiding to make multiple similar ramp textures.
