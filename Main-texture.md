@@ -1,4 +1,13 @@
-![](https://github.com/Cibbi/Toony-standard/blob/master/WikiMedia/MainSection/MainTexture.png)
+<table>
+    <tr>
+        <td><b>Minimum Inspector Level</b></td>
+        <td>Basic</td>
+    </tr>
+    <tr>
+        <td><b>Available since</b></td>
+        <td>1.0</td>
+    </tr>
+</table>
 
 Well, not that much to say here, is the main texture of the material _you have that right?_
 

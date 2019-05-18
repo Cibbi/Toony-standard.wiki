@@ -1,4 +1,13 @@
-![](https://github.com/Cibbi/Toony-standard/wiki/WikiMedia/MainSection/BlendMode.png)  
+<table>
+    <tr>
+        <td><b>Minimum Inspector Level</b></td>
+        <td>Basic</td>
+    </tr>
+    <tr>
+        <td><b>Available since</b></td>
+        <td>1.0</td>
+    </tr>
+</table>
 
 The blend mode, like in standard shader, will reflect the transparency properties of the object, as listed below:
 

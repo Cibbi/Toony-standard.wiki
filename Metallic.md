@@ -1,3 +1,24 @@
-A metallic map is a greyscale map that defines which parts of the model are metallic and which ones aren't. it also has a slider to determine the intensity, mainly used when you have no maps set (if you have a map set you should have the slider set to 1).
+<table>
+    <tr>
+        <td><b>Minimum Inspector Level</b></td>
+        <td>Basic</td>
+    </tr>
+    <tr>
+        <td><b>Available since</b></td>
+        <td>1.0</td>
+    </tr>
+</table>
 
-When making a metallic map remember that in real life an object is eihter metallic or dielectric, and there isn't anything in between, so a metallic value  that is not eihter 0 or 1 doesn't represent a realistic object, _But since is a game nobody can stop you from doing just that_.
+This parameter defines if the material is metallic or not, and is available only in the metallic workflow. 
+
+While you have the option to have whatever value between 0 and 1 keep in mind that you should have either 0 or 1, cause interemediate values represent conditions that are not possible in real life, _But since is a game nobody can stop you from doing just that_.
+
+This parameter has also differences based on the inspector mode you selected.
+
+### Basic level
+
+On the basic level you only have a slider to decide whenever a material is metallic or not.
+
+### Normal and Expert levels
+
+On this levels you have the ability to set both the slider and a metallic map to map areas of you model to be metallic or not. If you use a metallic map, you should keep the slider set to 1.

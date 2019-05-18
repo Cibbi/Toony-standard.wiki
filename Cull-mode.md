@@ -1,4 +1,13 @@
-![](https://github.com/Cibbi/Toony-standard/blob/master/WikiMedia/MainSection/CullMode.png)
+<table>
+    <tr>
+        <td><b>Minimum Inspector Level</b></td>
+        <td>Basic</td>
+    </tr>
+    <tr>
+        <td><b>Available since</b></td>
+        <td>1.0</td>
+    </tr>
+</table>
 
 Cull mode defines which faces of a mesh will be rendered (or, if we want to be picky, it defines which faces of a mesh will be culled, and therefore not rendered).
 

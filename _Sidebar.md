@@ -23,9 +23,11 @@
 <details>
 <summary>Rim Light Options</summary>
 
+* [Rim color](https://github.com/Cibbi/Toony-standard/wiki/Rim-color)
 * [Rim intensity](https://github.com/Cibbi/Toony-standard/wiki/Rim-intensity)
 * [Rim strength](https://github.com/Cibbi/Toony-standard/wiki/Rim-strength)
 * [Rim sharpness](https://github.com/Cibbi/Toony-standard/wiki/Rim-sharpness)
+* [Emissive rim](https://github.com/Cibbi/Toony-standard/wiki/Emissive-rim)
 </details>
 
 <details>
@@ -33,25 +35,25 @@
 
 * [Workflow](https://github.com/Cibbi/Toony-standard/wiki/Workflow)
   * [Metallic](https://github.com/Cibbi/Toony-standard/wiki/Metallic)
-  * Specular 
-* Smoothness
-* Specular mode
-  * Anisotropic
-  * Fake
-* Indirect source
-* Toony highlights
-  * Highlight ramp
-  * Highlight ramp offset
-  * Highlight intensity
-* Highlight patter
+  * [Specular](https://github.com/Cibbi/Toony-standard/wiki/Specular)
+* [Smoothness](https://github.com/Cibbi/Toony-standard/wiki/Smoothness)
+* [Specular mode](https://github.com/Cibbi/Toony-standard/wiki/Specular-mode)
+  * [Anisotropic](https://github.com/Cibbi/Toony-standard/wiki/Anisotropic)
+  * [Fake](https://github.com/Cibbi/Toony-standard/wiki/Fake)
+* [Indirect source](https://github.com/Cibbi/Toony-standard/wiki/Indirect-source)
+* [Toony highlights](https://github.com/Cibbi/Toony-standard/wiki/Toony-highlights)
+  * [Highlight ramp](https://github.com/Cibbi/Toony-standard/wiki/Highlight-ramp)
+  * [Highlight ramp offset](https://github.com/Cibbi/Toony-standard/wiki/Highlight-ramp-offset)
+  * [Highlight intensity](https://github.com/Cibbi/Toony-standard/wiki/Highlight-intensity)
+* [Highlight patter](https://github.com/Cibbi/Toony-standard/wiki/Highlight-pattern)
 </details>
 
 <details>
 <summary>Detail options</summary>
 
-* Detail mask
-* Detail intensity
-* Detail pattern
-* Detail normal
+* [Detail mask](https://github.com/Cibbi/Toony-standard/wiki/Detail-mask)
+* [Detail intensity](https://github.com/Cibbi/Toony-standard/wiki/Detail-intensity)
+* [Detail pattern](https://github.com/Cibbi/Toony-standard/wiki/Detail-pattern)
+* [Detail normal](https://github.com/Cibbi/Toony-standard/wiki/Detail-normal)
 
 </details>
