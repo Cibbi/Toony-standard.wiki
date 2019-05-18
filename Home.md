@@ -23,7 +23,7 @@ Here's the list of all the properties in this section:
 * [Cull mode](https://github.com/Cibbi/Toony-standard/wiki/Cull-mode)
 * [Main texture](https://github.com/Cibbi/Toony-standard/wiki/Main-texture)
 * [Normal](https://github.com/Cibbi/Toony-standard/wiki/Normal)
-* [Occlusion](https://github.com/Cibbi/Toony-standard/wiki/Occlusion) (Normal+)
+* [Occlusion](https://github.com/Cibbi/Toony-standard/wiki/Occlusion)
 * [Emission](https://github.com/Cibbi/Toony-standard/wiki/Emission)
 * [Tiling and offset](https://github.com/Cibbi/Toony-standard/wiki/Tiling-and-offset)
 
