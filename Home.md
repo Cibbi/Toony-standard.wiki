@@ -125,3 +125,24 @@ This sections contains options to set detail maps that are highly tiled for addi
 * [Detail intensity](https://github.com/Cibbi/Toony-standard/wiki/Detail-intensity)
 * [Detail pattern](https://github.com/Cibbi/Toony-standard/wiki/Detail-pattern)
 * [Detail normal](https://github.com/Cibbi/Toony-standard/wiki/Detail-normal)
+
+
+## Specular options (basic version)
+
+<table>
+    <tr>
+        <td><b>Minimum Inspector Level</b></td>
+        <td>Normal</td>
+    </tr>
+    <tr>
+        <td><b>Available since</b></td>
+        <td>1.0</td>
+    </tr>
+</table>
+
+This is the basic inspector level of the specular section and has only some features enabled.
+
+* [Metallic](https://github.com/Cibbi/Toony-standard/wiki/Metallic)
+* [Smoothness](https://github.com/Cibbi/Toony-standard/wiki/Smoothness)
+* [Toony highlights](https://github.com/Cibbi/Toony-standard/wiki/Toony-highlights)
+
