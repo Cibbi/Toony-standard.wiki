@@ -9,7 +9,7 @@
     </tr>
 </table>
 
-WHen in fake specular mode, 2 more options appear.
+When in fake specular mode, 2 more options appear.
 
 The first one is the texture that will be used for the fake specular highlight.
 
