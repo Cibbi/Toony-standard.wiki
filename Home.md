@@ -197,7 +197,7 @@ If you have outlines enabled you will have 2 sets of the following parameters, o
 <table>
     <tr>
         <td><b>Minimum Inspector Level</b></td>
-        <td>Normal</td>
+        <td>Basic</td>
     </tr>
     <tr>
         <td><b>Available since</b></td>
