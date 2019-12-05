@@ -11,17 +11,16 @@
 </details>
 
 <details>
-<summary>Toon ramp Options</summary>
+<summary>Toon ramp options</summary>
 
 * [Toon ramp](https://github.com/Cibbi/Toony-standard/wiki/Toon-ramp)
 * [Ramp offset](https://github.com/Cibbi/Toony-standard/wiki/Ramp-offset)
 * [Shadow intensity](https://github.com/Cibbi/Toony-standard/wiki/Shadow-intensity)
 * [Occlusion ramp offset](https://github.com/Cibbi/Toony-standard/wiki/Occlusion-ramp-offset)
-* [Fake light](https://github.com/Cibbi/Toony-standard/wiki/Fake-light)
 </details>
 
 <details>
-<summary>Rim Light Options</summary>
+<summary>Rim light options</summary>
 
 * [Rim color](https://github.com/Cibbi/Toony-standard/wiki/Rim-color)
 * [Rim intensity](https://github.com/Cibbi/Toony-standard/wiki/Rim-intensity)
@@ -31,7 +30,7 @@
 </details>
 
 <details>
-<summary>Specular Options</summary>
+<summary>Specular options</summary>
 
 * [Workflow](https://github.com/Cibbi/Toony-standard/wiki/Workflow)
   * [Metallic](https://github.com/Cibbi/Toony-standard/wiki/Metallic)
@@ -40,7 +39,7 @@
 * [Specular mode](https://github.com/Cibbi/Toony-standard/wiki/Specular-mode)
   * [Anisotropic](https://github.com/Cibbi/Toony-standard/wiki/Anisotropic)
   * [Fake](https://github.com/Cibbi/Toony-standard/wiki/Fake)
-* [Indirect source](https://github.com/Cibbi/Toony-standard/wiki/Indirect-source)
+* [Indirect fallback](https://github.com/Cibbi/Toony-standard/wiki/Indirect-fallback)
 * [Toony highlights](https://github.com/Cibbi/Toony-standard/wiki/Toony-highlights)
   * [Highlight ramp](https://github.com/Cibbi/Toony-standard/wiki/Highlight-ramp)
   * [Highlight ramp offset](https://github.com/Cibbi/Toony-standard/wiki/Highlight-ramp-offset)
@@ -55,5 +54,45 @@
 * [Detail intensity](https://github.com/Cibbi/Toony-standard/wiki/Detail-intensity)
 * [Detail pattern](https://github.com/Cibbi/Toony-standard/wiki/Detail-pattern)
 * [Detail normal](https://github.com/Cibbi/Toony-standard/wiki/Detail-normal)
+
+</details>
+
+<details>
+<summary>Subsurface scattering options</summary>
+
+* [Thickness map](https://github.com/Cibbi/Toony-standard/wiki/Thickness-map)
+* [Color](https://github.com/Cibbi/Toony-standard/wiki/SSS-color)
+* [Distortion](https://github.com/Cibbi/Toony-standard/wiki/SSS-distortion)
+* [Power](https://github.com/Cibbi/Toony-standard/wiki/SSS-power)
+* [Scale](https://github.com/Cibbi/Toony-standard/wiki/SSS-scale)
+
+</details>
+
+<details>
+<summary>Outline options</summary>
+
+* [Outline texture](https://github.com/Cibbi/Toony-standard/wiki/Outline-texture)
+* [Outline width](https://github.com/Cibbi/Toony-standard/wiki/Outline-width)
+* [Horizontal offset](https://github.com/Cibbi/Toony-standard/wiki/Horizontal-offset)
+* [Vertical offset](https://github.com/Cibbi/Toony-standard/wiki/Vertical-offset)
+* [Emissive outline](https://github.com/Cibbi/Toony-standard/wiki/Emissive-outline)
+
+</details>
+
+<details>
+<summary>Outline options</summary>
+
+* [Stencil ID](https://github.com/Cibbi/Toony-standard/wiki/Stencil-id)
+* [Stencil comparison](https://github.com/Cibbi/Toony-standard/wiki/Stencil-comparison)
+* [Stencil operation](https://github.com/Cibbi/Toony-standard/wiki/Stencil-comparison)
+
+</details>
+
+<details>
+<summary>Specular options (basic version)</summary>
+
+* [Metallic](https://github.com/Cibbi/Toony-standard/wiki/Metallic)
+* [Smoothness](https://github.com/Cibbi/Toony-standard/wiki/Smoothness)
+* [Toony highlights](https://github.com/Cibbi/Toony-standard/wiki/Toony-highlights)
 
 </details>

@@ -14,3 +14,5 @@ This texture is used to decide how the model will be shaded, pretty much is what
 Ramps can be both horizzontal (left to right) and vertical (down to up), so you can _use that toon ramp you found between the textures of your new mmd model you just converted in blender right now_.
 
 Comes with a color parameter if you want to have colored shadows.
+
+Since 2.0 for normal and expert inspector levels there's also an additional button that opens a [gradient editor](https://github.com/Cibbi/Toony-standard/wiki/Gradient-editor) that gives you the ability to generate a custom toon ramp and preview the gradient changes in realtime.

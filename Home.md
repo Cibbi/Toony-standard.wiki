@@ -34,7 +34,7 @@ On the basic inspector level this sections also has a couple more parameters tha
 * [Shadow intensity](https://github.com/Cibbi/Toony-standard/wiki/Shadow-intensity)
 
 
-## Toon Ramp Options
+## Toon Ramp options
 
 <table>
     <tr>
@@ -49,13 +49,14 @@ On the basic inspector level this sections also has a couple more parameters tha
 
 This section contains everything that has to do with the direct toon lighting.
 
+NOTE: when this section is not enabled, the shader will revert to a standard like diffuse. This gives the ability to use this shader for more pbr like approaches but still having all the other settings.
+
 * [Toon ramp](https://github.com/Cibbi/Toony-standard/wiki/Toon-ramp)
 * [Ramp offset](https://github.com/Cibbi/Toony-standard/wiki/Ramp-offset)
 * [Shadow intensity](https://github.com/Cibbi/Toony-standard/wiki/Shadow-intensity)
 * [Occlusion ramp offset](https://github.com/Cibbi/Toony-standard/wiki/Occlusion-ramp-offset)
-* [Fake light](https://github.com/Cibbi/Toony-standard/wiki/Fake-light)
 
-## Rim light Options
+## Rim light options
 
 <table>
     <tr>
@@ -98,7 +99,7 @@ This section is for adding and customizing the specular reflections of the mater
 * [Specular mode](https://github.com/Cibbi/Toony-standard/wiki/Specular-mode)
   * [Anisotropic](https://github.com/Cibbi/Toony-standard/wiki/Anisotropic)
   * [Fake](https://github.com/Cibbi/Toony-standard/wiki/Fake)
-* [Indirect source](https://github.com/Cibbi/Toony-standard/wiki/Indirect-source)
+* [Indirect fallback](https://github.com/Cibbi/Toony-standard/wiki/Indirect-fallback)
 * [Toony highlights](https://github.com/Cibbi/Toony-standard/wiki/Toony-highlights)
   * [Highlight ramp](https://github.com/Cibbi/Toony-standard/wiki/Highlight-ramp)
   * [Highlight ramp offset](https://github.com/Cibbi/Toony-standard/wiki/Highlight-ramp-offset)
@@ -126,6 +127,70 @@ This sections contains options to set detail maps that are highly tiled for addi
 * [Detail pattern](https://github.com/Cibbi/Toony-standard/wiki/Detail-pattern)
 * [Detail normal](https://github.com/Cibbi/Toony-standard/wiki/Detail-normal)
 
+## Subsurface scattering options
+
+<table>
+    <tr>
+        <td><b>Minimum Inspector Level</b></td>
+        <td>Normal</td>
+    </tr>
+    <tr>
+        <td><b>Available since</b></td>
+        <td>2.0</td>
+    </tr>
+</table>
+
+This section is used to add the subsurface scattering effects on the material, useful for skin.
+
+* [Thickness map](https://github.com/Cibbi/Toony-standard/wiki/Thickness-map)
+* [Color](https://github.com/Cibbi/Toony-standard/wiki/SSS-color)
+* [Distortion](https://github.com/Cibbi/Toony-standard/wiki/SSS-distortion)
+* [Power](https://github.com/Cibbi/Toony-standard/wiki/SSS-power)
+* [Scale](https://github.com/Cibbi/Toony-standard/wiki/SSS-scale)
+
+## Outline options
+
+<table>
+    <tr>
+        <td><b>Minimum Inspector Level</b></td>
+        <td>Basic</td>
+    </tr>
+    <tr>
+        <td><b>Available since</b></td>
+        <td>2.0</td>
+    </tr>
+</table>
+
+This section is used to add and modify the outlines of the material.
+
+This section is available only on Opaque, Cutout and Dither [blend modes](https://github.com/Cibbi/Toony-standard/wiki/Blend-mode).
+
+* [Outline texture](https://github.com/Cibbi/Toony-standard/wiki/Outline-texture)
+* [Outline width](https://github.com/Cibbi/Toony-standard/wiki/Outline-width)
+* [Horizontal offset](https://github.com/Cibbi/Toony-standard/wiki/Horizontal-offset)
+* [Vertical offset](https://github.com/Cibbi/Toony-standard/wiki/Vertical-offset)
+* [Emissive outline](https://github.com/Cibbi/Toony-standard/wiki/Emissive-outline)
+
+## Stencil options
+
+<table>
+    <tr>
+        <td><b>Minimum Inspector Level</b></td>
+        <td>Expert</td>
+    </tr>
+    <tr>
+        <td><b>Available since</b></td>
+        <td>2.0</td>
+    </tr>
+</table>
+
+This section is used to modify the stenciling parameters for both the material and it's outlines (if outlines are enabled).
+
+If you have outlines enabled you will have 2 sets of the following parameters, one for the material itself and one for outlines.
+
+* [Stencil ID](https://github.com/Cibbi/Toony-standard/wiki/Stencil-id)
+* [Stencil comparison](https://github.com/Cibbi/Toony-standard/wiki/Stencil-comparison)
+* [Stencil operation](https://github.com/Cibbi/Toony-standard/wiki/Stencil-comparison)
 
 ## Specular options (basic version)
 

@@ -27,3 +27,9 @@ Fade materials are transparent objects that will get more and more transparent d
 
 Transparent materials are similar to fade materials, but, unlike fade ones, cannot become completely invisible.
 Long story short, the math behind transparent materials is more phisically accurate, so it makes it not disappear when the alpha is 0 (your windows aren't invisible after all).
+
+#### Dither
+
+Materials in this blend mode will have a dithering pattern based on the alpha channel, this is commonly used in games to simulate objects that are not inheritely transparent, but do let you see what's behind (for example, hair).
+It can also be used to just simulate actual transparent materials, it has the advantage to still be less expensive than fully transparent objects, as well as not having sorting problems, but it has a worse look overall. 
+The best use case for this blend mode is for hair.
