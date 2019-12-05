@@ -11,13 +11,13 @@
 
 This parameter defines the type of indrect specular light that is going to be seen.
 
-On 2.0 onwards this option will decide the fallback probe instead of always replacing it, unless you check the "always use fallback" checkbox, (available only if any option aside from "None")
+On 2.0 onwards this option will decide the fallback probe instead of always replacing it, unless you check the "always use fallback" checkbox (available only if any option aside from "None")
 
 #### Probe/None
 
 The indirect specular source will be the scene specular probes.
 
-On 2.0 onwards this option changed the name to "None2, standing for no fallbacks set.
+On 2.0 onwards this option changed the name to "None", standing for no fallbacks set.
 
 #### Matcap
 
