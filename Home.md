@@ -193,7 +193,7 @@ If you have outlines enabled you will have 2 sets of the following parameters, o
 
 * [Stencil ID](https://github.com/Cibbi/Toony-standard/wiki/Stencil-id)
 * [Stencil comparison](https://github.com/Cibbi/Toony-standard/wiki/Stencil-comparison)
-* [Stencil operation](https://github.com/Cibbi/Toony-standard/wiki/Stencil-comparison)
+* [Stencil operation](https://github.com/Cibbi/Toony-standard/wiki/Stencil-operation)
 
 ## Specular options (basic version)
 
