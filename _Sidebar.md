@@ -8,6 +8,8 @@
 * [Occlusion](https://github.com/Cibbi/Toony-standard/wiki/Occlusion)
 * [Emission](https://github.com/Cibbi/Toony-standard/wiki/Emission)
 * [Tiling and offset](https://github.com/Cibbi/Toony-standard/wiki/Tiling-and-offset)
+
+* [MSOT map](https://github.com/Cibbi/Toony-standard/wiki/MSOT-map)
 </details>
 
 <details>
