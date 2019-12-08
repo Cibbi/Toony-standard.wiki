@@ -82,11 +82,11 @@
 </details>
 
 <details>
-<summary>Outline options</summary>
+<summary>Stencil options</summary>
 
 * [Stencil ID](https://github.com/Cibbi/Toony-standard/wiki/Stencil-id)
 * [Stencil comparison](https://github.com/Cibbi/Toony-standard/wiki/Stencil-comparison)
-* [Stencil operation](https://github.com/Cibbi/Toony-standard/wiki/Stencil-comparison)
+* [Stencil operation](https://github.com/Cibbi/Toony-standard/wiki/Stencil-operation)
 
 </details>
 
