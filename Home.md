@@ -33,6 +33,9 @@ On the basic inspector level this sections also has a couple more parameters tha
 * [Ramp offset](https://github.com/Cibbi/Toony-standard/wiki/Ramp-offset)
 * [Shadow intensity](https://github.com/Cibbi/Toony-standard/wiki/Shadow-intensity)
 
+On the expert inspector you will get this additional parameters
+
+* [MSOT map](https://github.com/Cibbi/Toony-standard/wiki/MSOT-map)
 
 ## Toon Ramp options
 
