@@ -10,3 +10,5 @@
 </table>
 
 This parameters defines how much the outline is horizontaly displaced from its center.
+
+The value is in pixels.
